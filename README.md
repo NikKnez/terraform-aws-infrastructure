@@ -310,8 +310,8 @@ MIT License
 
 *Nikola Knezevic*
 - AWS Certified Cloud Practitioner
-- GitHub: @NikKnez
-- LinkedIn: linkedin.com/in/nikola-knezevic-devops
+- GitHub: [@NikKnez](https://github.com/NikKnez)
+- LinkedIn: [Nikola Knezevic](https://linkedin.com/in/nikola-knezevic-devops)
 
 ## References
 
